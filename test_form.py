@@ -27,7 +27,7 @@ def test_form():
     browser.element('[aria-label="Choose Tuesday, January 23rd, 1990"]').click()
 
     # Предметы
-    browser.element('#subjectsInput').type('Math').press_enter()
+    browser.element('#subjectsInput').type('Maths').press_enter()
 
     # Хобби
     browser.element('label[for="hobbies-checkbox-1"]').click()
@@ -60,7 +60,7 @@ def test_form():
             'Male',
             '1234567890',
             '23 January,1990',
-            'Math',
+            'Maths',
             'Sports',
             'test.jpg',
             'Some Street 1',
